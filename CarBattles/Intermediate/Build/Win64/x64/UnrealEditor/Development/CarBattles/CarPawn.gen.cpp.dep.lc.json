@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\unrealeditor\\inc\\carbattles\\uht\\carpawn.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\x64\\carbattleseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\carbattles\\definitions.carbattles.h",
+            "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\source\\carbattles\\carpawn.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputactionvalue.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputactionvalue.generated.h",
+            "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\unrealeditor\\inc\\carbattles\\uht\\carpawn.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

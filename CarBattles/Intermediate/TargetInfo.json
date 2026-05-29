@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "CarBattles",
+			"Path": "..\\Source\\CarBattles.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "CarBattlesEditor",
+			"Path": "..\\Source\\CarBattlesEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\unrealeditor\\inc\\carbattles\\uht\\carbattles.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\x64\\carbattleseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\ram_1\\documents\\github\\car-battles\\carbattles\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\carbattles\\definitions.carbattles.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

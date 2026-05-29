@@ -1,0 +1,17 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-CarBattles.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\CarBattlesEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\CarBattles.init.gen.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\CarPawn.gen.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\TestActor.gen.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\CarBattles.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\CarPawn.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\TestActor.cpp.obj"
+"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\Default.rc2.res"
+/OUT:"C:\Users\ram_1\Documents\GitHub\Car-Battles\CarBattles\Intermediate\Build\Win64\x64\UnrealEditor\Development\CarBattles\UnrealEditor-CarBattles.lib"
